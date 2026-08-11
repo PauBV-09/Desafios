@@ -1,0 +1,14 @@
+{
+  "nombre": "Desafío 2: Verificador de Palíndromos",
+  "descripcion": "Textos de prueba para verificar palíndromos",
+  "textos_prueba": [
+    "anita lava la tina",
+    "reconocer",
+    "A man, a plan, a canal: Panama",
+    "hola mundo",
+    "12321",
+    "No subas, abusón",
+    "python",
+    "¿Acaso hubo búhos acá?"
+  ]
+}

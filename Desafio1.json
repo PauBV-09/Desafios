@@ -1,0 +1,11 @@
+{
+  "nombre": "Desafío 1: Eliminar Duplicados",
+  "descripcion": "Arrays de prueba para eliminar elementos duplicados",
+  "arrays_prueba": [
+    [1, 2, 2, 3, 4, 4, 5, 3, 1],
+    ["a", "b", "c", "a", "b", "d", "e", "c"],
+    [1.5, 2.3, 1.5, 3.7, 2.3, 4.1, 1.5],
+    [10, 20, 30, 10, 40, 20, 50],
+    ["manzana", "pera", "manzana", "naranja", "pera", "uva"]
+  ]
+}
